@@ -1,0 +1,15 @@
+[submodule "JARVIS"]
+	path = JARVIS
+	url = git@github.com:CYPKNFT/JARVIS.git
+[submodule "OfflineMPCs"]
+	path = OfflineMPCs
+	url = git@github.com:CYPKNFT/OfflineMPCs.git
+[submodule "Tools"]
+	path = Tools
+	url = git@github.com:CYPKNFT/Tools.git
+[submodule "PortableChat"]
+	path = PortableChat
+	url = git@github.com:CYPKNFT/PortableChat.git
+[submodule "GitHubVault"]
+	path = GitHubVault
+	url = git@github.com:CYPKNFT/GitHubVault.git

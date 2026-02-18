@@ -1,0 +1,15 @@
+# Machine-local Claude Code data (tracked inside JARVIS)
+ClaudeChatHistory/
+.claude/
+
+# Dependencies and environments
+**/venv/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/.env
+
+# OS artifacts
+.DS_Store
+**/.DS_Store
